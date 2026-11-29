@@ -5,8 +5,9 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 <h1 data-importer="text" align="left">#WHOAMI</h1>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=900&color=CACACA&multiline=true&width=840&height=80&lines=Soy+Maximiliano+Rodiguez%2C+estudiante+del+curso+de+programaci%C3%B3n;+Web+Inicial+-+Front+End+Developer+-+Turno+Noche" alt="Typing SVG" /></a>
-
+<a href="https://git.io/typing-svg"><img 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&duration=2200&pause=600&color=F7F7F7&multiline=true&width=560&height=160&lines=Soy+Maximiliano+Rodriguez%2C+tengo+36+a%C3%B1os+y+soy+de+la+ciudad+de+Paran%C3%A1+Entre+R%C3%ADos;de+la+ciudad+de+Parana+Entre+R%C3%ADos.;Soy+estudiante+de+Full+Stack+Developer;turno+noche+de+UTN+B.A.;Deseo+obtener+los+conocimientos+necesarios;y+ejercer+profesionalmente+en+el+mercado+IT." alt="Typing SVG" /></a>
+                    
 <h2 data-importer="text" align="left">#STATUS</h2>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=33&duration=1800&pause=600&color=00FDE6&multiline=true&width=960&height=180&lines=USER%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0STATE%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0PROCESO;Rikardo_play%C2%A0%5BRUNING%5D%C2%A0%C2%A0%C2%A0Cursando+diplomatura;Rikardo_play%C2%A0%5BRUNING%5D%C2%A0%C2%A0%C2%A0Maquetando+interfaces;Rikardo_play%C2%A0%5BRUNING%5D%C2%A0%C2%A0%C2%A0Aprendiendo+Git+%26+GitHub" alt="Typing SVG" /></a>
 
