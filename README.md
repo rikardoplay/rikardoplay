@@ -49,7 +49,7 @@ No es un lenguaje de programación matemático, es un lenguaje de etiquetas que 
 <br>
 Una etiqueta es un elemento y la misma tiene 3 partes:<br>
 
-Etiqueta de apertura        Contenido          Etiqueta de cierre
+Apertura        Contenido          Cierre
 
   ⬆️                                    ⬆️                           ⬆️<br> 
 < b>                          <b><i>Hola Mundo</i></b>            < /b>
