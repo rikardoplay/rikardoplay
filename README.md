@@ -181,8 +181,8 @@ GitHub posee una herramienta para visualizar nuestro archivo `INDEX` y ver el di
 Como ya habiamos dicho, el lenguaje de HTML es un lenguaje de etiquetas, por lo que veremos algunas de ellas a continuación.
 <br>
 
-`< p >` ➡️ <b>Etiqueta de párrafo</b>  
-`<span>` Funciona como un contenedor en línea, puede agrupar partes especificas den una línea de código. Ej:<br>
+`< p >`  ➡️ <b>Etiqueta de párrafo</b>  
+`<span>` ➡️Funciona como un contenedor en línea, puede agrupar partes especificas den una línea de código. Ej:<br>
 < p > Texto decorativo dentro de un `< span >`párrafo `</span>` < / p ><br>
 
 <h2>$ANCLA</h2>
