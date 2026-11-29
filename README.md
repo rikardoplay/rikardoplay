@@ -86,6 +86,7 @@ Todo `programador` utiliza un programa para editar código, en nuestro caso util
 
 Antes que nada, GIT es una CLI (`COMMAND LIN INTERFACE`) o `INTERFACE DE LINEA DE COMANDOS` la cuál permite tener orden y control sobre las modificaciones que vayamos realizando dentro de nuestro código, por lo tanto, Git es un sistema de control de versiones. 
 Su función es la de simplificar el trabajo de un programador, y ayudar con el desarrollo del código de diversas maneras:<br>
+
 `Viajar en el tiempo`: Si rompes algo en tu código o documento, puedes volver a una versión anterior que funcionaba sin perder todo tu avance.
 
 `Experimentar sin miedo`: Puedes crear una copia paralela de tu proyecto para probar una idea nueva, ya sea agregar un boton, cambiar un color, etc. Si sale mal, la borras y tu proyecto original queda intacto. Si sale bien, la unes.
@@ -123,7 +124,7 @@ Comenzamos creando el repositorio `Git` en nuestra carpeta de proyecto, usamos c
 
 Los archivos que trabajaremos con Git pueden tener diferentes `estados`, y cada estado representa acciones que podemos realizar con el comando adecuado:<br>
 `UNTRACKED`  ➡️ <i>Archivo sin seguimiento</i><br>
-`STAGIN AREA`➡️ <i>Archivos listos para ser añadidos</i><br>
+`STAGIN AREA`➡️ <i>Archivos para ser añadidos</i><br>
 `COMMIT AREA`➡️ <i>Archivos commiteados</i>
 
 Se puede omitir el seguimiento de un determinado archivo, suele usarse para aquellos que guardan información sensible como configuraciones o claves privadas. Para hacer ésto se crea un archivo llamado `.gitignore` y dentro de este, se agregan los archivos que queremos que sean omitidos por el seguimiento. Ej:<br>
