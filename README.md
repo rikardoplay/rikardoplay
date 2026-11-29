@@ -174,6 +174,50 @@ Al enviar el comando por primera vez, nos pedirá iniciar sesión en GitHub con 
 
 GitHub posee una herramienta para visualizar nuestro archivo `INDEX` y ver el diseño de nuestra página, para realizar esto, nos dirigimos a SETTING/Pages (ubicado en el menú lateral izquierdo)/Dentro del Menú Branch desplegamos la flechita donde se encuentra el `None` y seleccionamos `main` y clicleamos en `SAVE`. Al hacer ésto, GitHub nos devolverá un link url donde podremos visualizar nuestro arhivo index 😎<br>
 
-<h2 align="center">CLASE 4: HTML</h2>
+<h2 align="center">CLASE 4: HTML SEMANTICO+FORMULARIO MULTIMEDIA</h2>
+<h3>$ETIQUETAS</h3>
+Como ya habiamos dicho, el lenguaje de HTML es un lenguaje de etiquetas, por lo que veremos algunas de ellas a continuación.
+<br>
+
+`< p >` ➡️ <b>Etiqueta de párrafo</b>  
+`<span>` Funciona como un contenedor en línea, puede agrupar partes especificas den una línea de código. Ej:<br>
+< p > Texto decorativo dentro de un `< span >`párrafo `</span>` < / p ><br>
+
+<h2>$ANCLA</h2>
+Sirve para realizar hipervínculos, el mismo puede ser utilizado para ir a páginas externas como internas, se utiliza el `comando a href`.
+
+<h3>$Páginas Externas</h3>
+
+`< a href="https://www.google.com" target="_blank" >` Ir a Google<br>
+<a href="https://www.google.com" target="_blank">Ir a Google</a><br>
+
+// ⭐ Añadimos el atributo `target=_blank` para que la pagina se abra en otra pestaña aunque aquí en `GitHub` este atributo no sea ejecutable 🫤
+
+<h3>$Paginas Internas</h3>
+Se utiliza para dirigirse a páginas internas dentro del mismo proyecto.Ej:<br>
+
+`< a href="./mi-proyecto/testeo.html" >`Ir a página de testeo<br>
+<a href="./mi-proyecto/testeo.html">Ir a página de testeo
+
+<h2>$ETIQUETAS MULTIMEDIA</h2>
+<h3>IMAGENES 🖼️</h3>
+Al igual que las paginas <b><i>internas</i></b> como <b><i>externas</i></b>, las archivos multimedia también pueden ser insertados de la misma forma.<br>
+
+` < img src="https://www.google.com/imagen-perro.jpg" alt="Imagen perro"> `<br>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK2ZCVjDUjS88ST2mCin_tud-DCvSbBg8rRNLCCFMk9taeT-uG2OoJOxxD&s=10" width="400px" alt="Imagen perro"><br>
+
+<h3>VIDEOS 🎞️</h3>
+Es la misma lógica para los arvhivos de <i>video</i><br>
+<br>
 
 
+https://github.com/user-attachments/assets/faef3c7a-8385-4928-b5f7-c2504fc8bd14
+
+
+<h2>IFRAME</h2>
+Permite incrustar páginas dentro de nuestras página, muy utilizado en paginas de empresas o locales comerciales, las cuales tienen su ubicación en Google Maps<br>
+
+`<iframe src="https://www.ejemplo.com" width="600"title="Sitio web de ejemplo"></iframe>`
+
+// ⭐ Como `GitHub` bloquea las etiquetas de <b>`IFRAME`</b>, no se podrá visualizar el contenido en esta web 😓.
