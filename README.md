@@ -52,7 +52,7 @@ Una etiqueta es un elemento y la misma tiene 3 partes:<br>
 Etiqueta de apertura        Contenido          Etiqueta de cierre
 
   ⬆️                                    ⬆️                           ⬆️<br> 
-< b>                          <b><i>Hola Mundo</i></b>                < /b>
+< b>                          <b><i>Hola Mundo</i></b>            < /b>
 
 <h2>RUTAS: RELATIVAS & ABSOLUTAS 📂</h2>
 <br>
