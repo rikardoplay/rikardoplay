@@ -223,3 +223,88 @@ Permite incrustar páginas dentro de nuestras página, muy utilizado en paginas 
 `<iframe src="https://www.ejemplo.com" width="600"title="Sitio web de ejemplo"></iframe>`
 
 // ⭐ Como `GitHub` bloquea las etiquetas de <b>`IFRAME`</b>, no se podrá visualizar el contenido en esta web 😓.
+
+<h2>$FORMULARIOS</h2>
+
+Permite a los usuarios el ingreso de `datos`. Todo formulario comienza con una etiqueta llamada `form`, es una etiqueta de cierre, y dentro el form, vamos a tener distintos campos. Ej:
+
+< form ><br>
+        < div ><br>
+             < label for="">Nombre y apellido:</label ><br>
+
+     
+// ⭐ <i>Los campos del form se deben de dividir con < DIV > y también se deben de agregar las etiquetas</i>`LABEL` <i>que son las que informan al usuario que tipos de datos debe de ingresar.</i>
+
+<br>
+
+Ahora creamos un <b>`INPUT`</b>. Éste sera el <b>campo</b> donde los usuarios ingresaran datos:<br>
+`< input type="text" >`<br>
+
+(con el `type` le indicamos que tipo de datos se deben de ingresar. Pueden ser <i>`alfabéticos, numéricos, correo, fecha, etc`</i>)
+
+Una vez teniendo estos dos espacios de trabajo (lo que informa que debe de ingresar y lo que ingresa), deberemos de conectar el `LABEL` con el `INPUT`, para hacerlo, se les debe de asignar un nombre al atributo <i><b>`FORM`</b></i>, éste tiene que ser el mismo del atributo ID del INPUT. Ej:<br>
+
+`< label for="fullname">Nombre completo:</label >`<<br>
+`< input type="text" id="fullname" >`<br>
+
+// ⭐ <i>Podemos crear diferentes ingresos de datos en nuestro formulario.</i>Ej:<br>
+`< form >`<br>
+  | `< div >`<br>
+        | `< label for="fullname">Nombre completo:</label >`<br>
+        | `< input  type="text" id="fullname" >`<br>
+  | `< div >`<br>
+          `< label for="email" >Ingresa tu correo`<br>
+          `< input type="email" id="email" >`<br>
+<br>
+Al finalizar creamos un botón para enviar el formulario, usamos:<br>
+   `< button type="submit">Enviar</button >`<br>
+ `< /form >`<br>
+
+<h3>$OPCIONES DE SELECCION</h3>
+
+Para otorgarle al usuario la alternativa de elegir entre opciones utilizamos la etiqueta `OPTIONS` y la etiqueta `SELECT` para contenedor dichas opciones dentro:<br>
+`< div >`<br>
+       < label for="país">Selecciona país:</label ><br>
+       `< select id="pais" >`<br>
+       `< options value="AR">Argentina</options >`<br>
+       `< options value="BR">Brasil</options >`<br>
+       `< options valule="CH">Chile</options >`<br>
+       `< options value="VZ">Venezuela</options >`<br>
+       `< options value="0" selected disable>No seleccionado</options >`<br>
+       //El atributo VALUE le otorgará un valor a ese dato ingresado, todo dato ingresado se le deberá de asignar un valor especifico que luego podrán ser guardadas en una base de datos.
+
+// ⭐ <i>Al último campo de `OPTIONS`, le agregamos los atributos de `selected` y `disable`. <b>SELECTED</b> es para que muestre el campo <i>pre-seleccionado</i>, y <b>DISABLE</b> para que el campo <i>no pueda ser seleccionado</i>, solo se mostrará el texto pero no tendrá interacción.
+
+<h3>$AREA DE TEXTO</h3>
+También añadimos un campo para el ingreso de texto largo, llamado <b>AREA DE TEXTO</b>, usado generalmente para ingresar descripciones:<br>
+
+  `< div >`<br>
+      `< label for="descripcion">Ingrese una descripción:</label >`<br>
+      `< textarea id="descripcion" rows="5" col="5"></textarea >`<br>
+
+// ⭐ <i>Añadimos los atributos de rows (filas) y col (columnas) para designar el espacio disponible para que el usuario ingrese texto.</i><br>
+
+// ⭐ <i>A los campos</i> <b>INPUT</b> <i>(que son los espacios donde el usuario ingresará información) se le puede añadir un atributo llamado</i> <b>PLACEHOLDER</b><i>, el cual mostrará de fondo un texto previamente configurado.Ej:</i><br>
+`< div >`<br>
+      `< label for="fullname">Nombre completo:</label >`<br>
+      `< input  type="text" id="fullname" placeholder="Cosme Fulanito" >`
+
+<h2 align="center">CLASE 5:INTRODUCCIÓN A CSS</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
