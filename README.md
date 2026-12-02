@@ -307,6 +307,8 @@ A la hora de empezar a crear una página web, debemos de tener en cuenta como es
 
 `< aside >` ➡️ <i>Contiene información secundaria que tiene poca relación con el tema principal, como publicidad, enlaces relacionados o una biografía.</i><br>
 
+`< section >` ➡️ <i>Agrupa contenido que está relacionado entre sí bajo un mismo tema. Cada section lleva su propio título</i><br>
+
 `< footer >` ➡️ <i>Es la parte de abajo del todo. Se usa para poner datos de contacto, derechos de autor.</i>
 
 
