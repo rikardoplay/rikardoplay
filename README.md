@@ -289,7 +289,32 @@ También añadimos un campo para el ingreso de texto largo, llamado <b>AREA DE T
       `< label for="fullname">Nombre completo:</label >`<br>
       `< input  type="text" id="fullname" placeholder="Cosme Fulanito" >`
 
-<h2 align="center">CLASE 5:INTRODUCCIÓN A CSS</h2>
+<h2 align="center">CLASE 5: INTRODUCCIÓN A CSS</h2>
+
+A la hora de empezar a crear una página web, debemos de tener en cuenta como esta desarrollada su `LYOUT`, es decir, como esta estructurada. En versiones anteriores de HTML, se utilizaban `< DIV >` para crear cada parte de la web y se le asignaba un nombre con el atributo `ID` para identificar dichas partes, pero con la llegada de `HTML 5`, se incorporaron `ETIQUETAS SEMANTICAS` que permiten identificar a los navegadores, de que sección se trata.<br>
+<br>
+  
+![Mascota](https://i.ibb.co/rRqPcMG2/LYOUT-HTML5.webp "Título opcional")
+  
+<i>El uso de éstas etiquetas, forma parte de las <b>BUENAS PRÁCTICAS de HTML</b>. Algunas etiquetas de estructura son:<br>
+`< header >` ➡️ <i>Es la parte superior de la página o de una sección. Suele llevar el logotipo, el título principal o una barra de búsqueda.</i><br>
+
+`< nav >` ➡️ <i>Contiene los enlaces principales para moverse por el sitio web.</i><br>
+
+`< main >` ➡️ <i>Aca va la información única y más importante de esa vista (solo debe haber uno por página).</i><br>
+
+`< article >` ➡️ <i>Es un bloque de contenido independiente que tiene sentido por sí solo, (por ejemplo, una noticia, una entrada de blog o el comentario de un usuario).</i><br>
+
+`< aside >` ➡️ <i>Contiene información secundaria que tiene poca relación con el tema principal, como publicidad, enlaces relacionados o una biografía.</i><br>
+
+`< footer >` ➡️ <i>Es la parte de abajo del todo. Se usa para poner datos de contacto, derechos de autor.</i>
+
+
+
+
+
+
+
 
 
 
