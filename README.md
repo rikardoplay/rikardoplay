@@ -318,6 +318,87 @@ A la hora de empezar a crear una página web, debemos de tener en cuenta como es
 
 
 
+<h3>$ESTILOS CSS</h3>
+
+Para empezar a conectar el archivo de `estilos.css` al `HTML`, debemos de añadir en el HEAD del HTML la siguiente etiqueta:<br>
+< link rel="stylesheet" href="./style.css" >
+
+// ⭐ <i>Al tener el `stylesheet`, el navegador descargará y ejecutará la hoja de estilo de esa dirección. Es importante recordar, que siempre debemos de utilizar el `ENRUTAMIENTO RELATIVO` para cargar nuestras hojas de estilos</i> ☝️🙂
+
+Tomando como elemento de prueba un `"Título H2"` del <b>HTML</b>, empezamos a darle estilos en nuestro <b>CSS</b> 😎:<br>
+`< h2 > Soy un Título < /h2 >` <br>
+
+`.h2 {`<br>
+`color:red` <br>
+`}`<br>
+
+En el ejemplo anterior, se esta cambiando la propiedad del color de todos los títulos h2.
+
+Con la propiedad `font-size`, se puede cambiar el tamaño del texto:<br>
+
+`.h2 {`<br>
+`color:red`<br>
+`font-size: 12px;`<br>
+`}`<br>
+
+<h3>$SELECTORES DE CSS</h3>
+Los selectores nos permiten seleccionar/filtrar grupos de elementos para poder darle estilos. En el ejemplo anterior, al especificar el selector `h2`, todos los elementos de ese tipo se seleccionarán y aplicaran los estilos que hayamos definido.
+
+
+<h3>$SELECTOR DE `CLASE`</h3>
+Estos selectores, seleccionan a todos los elementos que sean de la misma clase. Para especificar a que elemento corresponde la clase, primero debemos de agregarselos en el HTML. Ej:
+
+`< h2 class="nombre-marca">Soy un Título< /h2 >`
+
+`.nombre-marca {`<br>
+`color: blueviolet;`<br>
+`font-size: 48px;`<br>
+`}`
+
+// ⭐ <i>En este caso, se le esta especificando que los elementos cuya clase sean `nombre-marca` se verán afectados por los estilos que hayamos designados.</i>
+
+Es posible que 2 clases entren en conflicto con sus valores, ya que pueden `contradecirse` o `pisarse`:
+< h2 class="nombre-marca principal"<Soy un Título< /h2 ><br>
+
+`.nombre-marca {`<br>
+`color: blueviolet;`<br>
+`font-size: 48px;`<br>
+`}`
+
+`.principal {`
+`color: green;`<br>
+`background-color: blue`;<br>
+`}`
+
+// ⭐ <i>En este caso gana `.principal` ya que se aplica el efecto `CASCADA`, es decir, el último en ser añadido tiene prioridad.</i><br>
+
+<h3>$PROPIEDADES CSS</h3>
+Como venimos viendo en los ejemplos, a cada elemento se le añaden propiedades que podremos modificar a gusto, ya sea tamaño de letra, color de letra, color de fondo, etc. Algunas propiedades de CSS para los elementos que deberemos de conocer son:<br>
+
+<h4>$DE TEXTO</h4>
+font-size: Tamaño de fuente
+color: Color de un texto<br>
+
+`word-spacing`    ➡️ <i>Espaciado entre palabras</i><br>
+`letter-spacing`  ➡️ <i>Espaciado entre letras</i><br>
+`line-height`     ➡️ <i>Espacio entre renglones (interlineado)</i><br>
+`text-align`      ➡️ <i></i>Alineamiento de texto (centrado, izquierda, derecha, justificado)</i><br>
+`font-family`     ➡️ <i>Son las fuentes permitidas por los navegadores</i><br>
+
+// Se puede personalizar la fuente de letra de cualquier elemento. Si traemos fuentes de `Google Font` (https://fonts.google.com), se selecciona la fuente deseada, y en el 
+`Embed Code`, en el menú <b>WEB</b>, copiamos el código que figura entre las etiquetas de `< style >` y lo pegamos al inicio de nuestro archivo CSS junto con un @import url. Ej:
+@inport url (https://fonts.google.com/)
+
+ Y finalmente pegamos la instruccion y la pegamos en el elemento que se quiera aplicar
+
+
+
+
+
+
+
+
+
 
 
 
