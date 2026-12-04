@@ -385,11 +385,34 @@ color: Color de un texto<br>
 `text-align`      ➡️ <i></i>Alineamiento de texto (centrado, izquierda, derecha, justificado)</i><br>
 `font-family`     ➡️ <i>Son las fuentes permitidas por los navegadores</i><br>
 
-// Se puede personalizar la fuente de letra de cualquier elemento. Si traemos fuentes de `Google Font` (https://fonts.google.com), se selecciona la fuente deseada, y en el 
-`Embed Code`, en el menú <b>WEB</b>, copiamos el código que figura entre las etiquetas de `< style >` y lo pegamos al inicio de nuestro archivo CSS junto con un @import url. Ej:
-@inport url (https://fonts.google.com/)
+// ⭐ En este `CSS`, se puede personalizar la fuente de letra de cualquier elemento. Si traemos fuentes de `Google Font` (https://fonts.google.com).<br>
 
- Y finalmente pegamos la instruccion y la pegamos en el elemento que se quiera aplicar
+Se selecciona la fuente deseada, y clicleamos en `GET FONT`
+
+[![estilo-de-letra2.jpg](https://i.postimg.cc/fRG0N1Vw/estilo-de-letra2.jpg)](https://postimg.cc/xXPdGxG7)
+
+Clicleamo en `Embed Code` 
+
+[![codigo.jpg](https://i.postimg.cc/9f9gX3Jj/codigo.jpg)](https://postimg.cc/DW2P5M9C)
+
+En el menú <b>WEB</b>, clicleamos en `@import` y copiamos el código que figura entre las etiquetas de `< style >`
+
+[![codigo-copiado-2.jpg](https://i.postimg.cc/1R0tnf4C/codigo-copiado-2.jpg)](https://postimg.cc/Wt3jxpGg)
+
+y lo pegamos al inicio de nuestro archivo CSS junto con un `@import url`.
+
+[![codigo-en-css.jpg](https://i.postimg.cc/T2skbYSW/codigo-en-css.jpg)](https://postimg.cc/PNmzshdt)
+
+Finalmente, pegamos la instrucción en el elemento que queremos aplicar este estilo de letra:
+
+ [![instruccion.jpg](https://i.postimg.cc/dQR2sQFy/instruccion.jpg)](https://postimg.cc/XXJGxbpj)
+
+
+Para los elementos que no son texto, también se les puede agregar propiedades, algunas de ellas son:<br>
+`background-color` ➡️Color de fondo<br>
+`color`➡️ Color de letra<br>
+`border` ➡️ Borde<br>
+`font-size` ➡️ Tamaño de fuente
 
 
 
