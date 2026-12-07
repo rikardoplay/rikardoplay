@@ -413,29 +413,62 @@ Para los elementos que no son texto, también se les puede agregar propiedades, 
 `color`➡️ Color de letra<br>
 `border` ➡️ Borde<br>
 `font-size` ➡️ Tamaño de fuente
+`text-decoration` ➡️ Se aplica subrayados, tachados, y bordes. Ejemplo:<br>
 
+< h1 class="title">Hola mundo</h1 >
 
+`.title {`<br>
+`text-decoration: 1px solid inderline red;`<br>
+`}`
 
+`text-shadow` ➡️ Añade sombras al texto. Ej:
 
+< h1 class="title">Hola mundo< /h1 >
 
+`.title {`<br>
+`text-shadow: 0px 0px 3px black;`<br>
+`}`
 
+// ⭐ <i>El valor de esta propiedad represent lo siguiente: Eje X, eje Y, intensidad de sombra y color de sombra</i>
 
+`fonts-style` Permite determinar que tipo de fuente uno quiere, bolico, italico, etc.
 
+< h1 class="title">Hola mundo< /h1 >
 
+`.title {`<br>
+`font-style: oblique`<br>
+`}`
 
+<h2 align="center">CLASE 6:BOX MODEL</h2>
 
+Cada elemento que se coloca dentro del `HTML`, ya sea boton, texto, imagen, es como un elemento rectangular. El boxmodel es la forma en la que CSS mide ese paquete y calcula el espacio que ocupa.
+[![box-model.png](https://i.ibb.co/PZwT0vbc/box-model.png)](https://postimg.cc/n9Xnd578)
 
+Por cada caja, tenemos 4 cajas dentro:
+1) `Contenido` ➡️ Contenido o elemento principal de la caja.
+2) `Padding` ➡️ Espacio vacio entre el contenido y el borde.
+3) `Borde` ➡️ Marco que rodea al padding y al contenido.
+4) `Margen` ➡️ Espacio vacio por fuera de la caja con otras cajas.
 
+<h2>$ALINEACIÓN DE CAJAS</h2>
 
+Una cosa es el tamaño de la caja y otra es como se comporta al lado de otras, este tipo de comportamiento lo define el <b>`DISPLAY`:</b>
+ 
+`DISPLAY INLINE` Va pegado en la misma linea de texto y ocupa solo lo que mide su contenido. Ej: Etiqueta `< span >`<br>
+`DISPLAY BLOCK` Ocupa todo el ancho disponible de izquierda a derecha. Ej: Etiqueta < p >, las etiquetas semánticas, etc.<br>
+`DISPLAY INLINE-BLOCK` Coloca uno al lado del otro como en línea pero permite controlar ancho y alto como un bloque. Ej: Botones, tarjetas alineadas en fila, etc.
 
+<b>`CAJA SIMPLE`</b>
+< div class="caja">Hola soy una caja< /div >
+ 
+`.caja {`
+`width: 200px;`  //Define el ancho
+`height: 200px;`  //Define el alto
+`background-color: red`
+`}`
 
-
-
-
-
-
-
-
+// ⭐ <i>Para evitar realizar cálculos entre las dimensiones del padding, content y demás, se usa la propiedad<br></i>
+`box-sizing: border-box;`. Esta propiedad termina englobando a todos los elementos y si cambiamos las medidas cambiara las medidas del border y cada cosa que tengamos adentro se ira amoldando al tamaño final de nuestra caja.
 
 
 
