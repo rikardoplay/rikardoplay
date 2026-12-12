@@ -528,6 +528,61 @@ Si estamos trabajando en la dirección de fila `(ROW)`, podemos contar con otros
 `padding: 0 12px` <i>// Cero pading porque esta centrado en el eje Y y 12px para el eje X</i>
 
 
+`gap` Ésta propiedad otorga un espaciado entre los hijos, siempre y cuando haya espacio restante, de lo contrario, los hijos empezarán a achicarse. Ej:<br>
+`.padre {`<br>
+`flex-direction: row;`<br>
+`justify-content: end;`<br>
+`align-items: center;`<br>
+`gap: 16px;`<br>
+`}`<br>
+
+// ⭐⚠️ Todas las propiedades que estamos viendo, justify-content, align-items, gap, SIEMPRE funcionaran en `FLEX`. Si no aclaramos que el `ELEMENTO PADRE` es FLEX, ninguna propiedad funcionará.
+
+<h3>$ALINEACIÓN EN COLUMN</h3>
+
+Cuando la alineación de los hijos en en `COLUMN`, se invierte el control de ejes, es decir, `justify-content` alineará en el eje Y y `align-items` alineará en el eje X. Resumido quedaría de esta manera:<br>
+
+`flex-direction: row`<br>
+justify-content manejara eje X<br>
+align-items manejará eje Y<br>
+
+`flex-direction: column`<br>
+justify-content manejara eje Y<br>
+align-items manejará eje X<br>
+
+`hover` Esta propiedad permite cambiar el estilo de un elemento. Ej: Puede cambiar el color de su texto, el color de su fondo, etc. Veamos un ejemplo:<br>
+
+<b>ESTILO NORMAL DEL BOTON</b>
+`button {`<br>
+`background-color: blue;`<br>
+`color: white;`
+`}`
+
+Agregando HOVER, cambia el fondo del boton y el puntero cambia a manito cuando el mouse pasa por encima:
+`button:hover {`<br>
+`background-color: darkblue;` Cambia el color de fondo del boton<br>
+`cursor: pointer;` Cambia la flecha por una manito<br>
+`}`
+
+<h3>$TRANSICIONES</h3>
+Las transiciones en CSS hacen que el cambio entre dos estados de un elemento sea suave y gradual en vez de un golpe seco. Ej:<br>
+
+`.boton {`<br>
+`background-color: #334155;`<br>
+`transform: scale(1);`<br>
+`transition: background-color 0.3s ease, transform 0.2s ease-out;`<br>
+`}`<br>
+
+`.boton:hover {`<br>
+`background-color: #2563eb;`<br>
+`transform: scale(1.05);`<br>
+`}`<br>
+
+// ⭐ En este caso el tamaño del boton cambiara suavemente y no de golpe al pasar el cursos sobre el.
+
+
+
+
 
 
 
