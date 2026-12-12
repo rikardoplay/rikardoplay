@@ -442,7 +442,7 @@ Para los elementos que no son texto, también se les puede agregar propiedades, 
 <h2 align="center">CLASE 6:BOX MODEL</h2>
 
 Cada elemento que se coloca dentro del `HTML`, ya sea boton, texto, imagen, es como un elemento rectangular. El boxmodel es la forma en la que CSS mide ese paquete y calcula el espacio que ocupa.
-[![box-model.png](https://i.ibb.co/PZwT0vbc/box-model.png)](https://postimg.cc/n9Xnd578)
+<a href="https://ibb.co/rNr3DWc"><img src="https://i.ibb.co/NbBrc4m/box-moddeling.webp" alt="box-moddeling" border="0"></a>
 
 Por cada caja, tenemos 4 cajas dentro:
 1) `Contenido` ➡️ Contenido o elemento principal de la caja.
@@ -469,6 +469,72 @@ Una cosa es el tamaño de la caja y otra es como se comporta al lado de otras, e
 
 // ⭐ <i>Para evitar realizar cálculos entre las dimensiones del padding, content y demás, se usa la propiedad<br></i>
 `box-sizing: border-box;`. Esta propiedad termina englobando a todos los elementos y si cambiamos las medidas cambiara las medidas del border y cada cosa que tengamos adentro se ira amoldando al tamaño final de nuestra caja.
+
+// ⭐ <i>Para definir si queremos que un elemento sea visto en la totalidad de la pantalla, utilizamos una
+propiedad llamada</i> `height`, <i>la cual le especificamos cuanto porcentaje de pantalla visible queremos que se vea.</i> Ej:<br>
+`.padre {`<br>
+`height: 100vh;`
+`}`<br>
+
+// ⭐ El <b>VH</b> significa `VIEWPORT` y hace referencia la área visible de dicho objeto. En este caso 100% se vera la totalidad del espacio visible.<br>
+
+<h2>CLASE 07: FLEXBOX</h2>
+Flexbox, es una tecnología que nos permite ajustar los elementos de la pantalla. Se basa en el principio
+fundamental de "Un padre ordenando a sus hijos". Siempre se le aplica al <b>`PADRE`</b>, nunca a los hijos. Es una tecnología UNIDIMENSIONAL:<br>
+
+<i>Los hijos de ordenan horizontalmente:</i> `ROW` (Fila)
+<i>Los hijos se ordenan verticalmente:</i> `COLUMN` (Columna).
+
+° Para activar `FLEXBOX` sobre un padre, simplemente debemos marcar en el padre que su display sea `FLEX`.
+Al hacer ésto, tanto el elemento padre como sus hijos directos, dejan de ser alcanzados por las reglas naturales del display, es decir <b>`INLINE`</b>, <b>`INLINE BLOCK<` o <b>`BLOCK`</b>.
+
+<h2>$PROPIEDADES DE FLEXBOX</h2>
+
+`flex-direction` Es la dirección que tendrán los hijos, puede ser fila (ROW) o columna (COLUMN)
+
+// ⭐ `FLEXBOX` <i>siempre por defecto tiene</i> `flex-direction` <i>en ROW, es decir, dirección en fila</i>
+
+
+
+`justify-content` Permite mover a los hijos en un cierto eje, puede ser `EJE X` o `EJE Y`, la cual dependerá previamente del <b>flex-direction</b>. Por defecto, si estamos trabajando con la dirección ROW, los elementos se alinearan en el <b>EJE X</b>.
+
+Esta alineación puede ser `START`, `CENTER`, `END`. Significa, alineado a la izquierda, centrado y alineado a la derecha. Ej:<br>
+`.padre {`<br>
+`flex-direction: row;`<br>
+`justify-content: end;`<br>
+`}`<br>
+
+// ⭐ Estoy enviando a los hijos a alinearse hacia la derecha.
+
+`align-items` Es lo mismo que justify-content pero en el eje de <b>`Y`</b>. Ej:<br>
+
+`.padre {`<br>
+`flex-direction: row;`<br>
+`justify-content: end;`<br>
+`align-items: center;`<br>
+`}`<br>
+
+// ⭐ Estoy enviando a los hijos a alinearse a la derecha del eje X y al centro del eje Y
+
+Si estamos trabajando en la dirección de fila `(ROW)`, podemos contar con otros valores para `justify-content` además de los ya conocidos START, CENTER y END. También tenemos `space-around`, `space-evenly` y `space-between`:
+
+`justify-content: space-around` <i>Le da el mismo espacio a los costados de cada caja, es decir a la derecha y a la izquierda.</i>
+
+`justify-content: space-evenly` <i>Divide el espacio restante entre los <b>hijos</b> y el <b>borde</b></i>
+
+`justify-content: space-between` El primer y el último hijo quedan pegados a los bordes de la caja y se reparten el espacio entre todos los hijos.
+
+// ⭐Generalmente, el valor mas usado es el `space-between` ya que permite tener un mejor control de las puntas del elemento. Para evitar ese "pegote" de hijos en los bordes, simplemente añadimos padding al padre y listo!. Recordar que al agregar padding, en caso que esten centrado en un eje vertical, se debe de especificar a donde se le quiere agregar padding ya que usa 2 valores respecto a cada eje. Ej:<br>
+`padding: 0 12px` <i>// Cero pading porque esta centrado en el eje Y y 12px para el eje X</i>
+
+
+
+
+
+
+
+
+
 
 
 
