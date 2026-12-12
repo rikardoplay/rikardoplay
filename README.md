@@ -440,7 +440,7 @@ Para los elementos que no son texto, también se les puede agregar propiedades, 
 `font-style: oblique`<br>
 `}`
 
-<h2 align="center">CLASE 6:BOX MODEL</h2>
+<h2 align="center">CLASE 6: BOX MODEL</h2>
 
 Cada elemento que se coloca dentro del `HTML`, ya sea boton, texto, imagen, es como un elemento rectangular. El boxmodel es la forma en la que CSS mide ese paquete y calcula el espacio que ocupa.
 <a href="https://ibb.co/rNr3DWc"><img src="https://i.ibb.co/NbBrc4m/box-moddeling.webp" alt="box-moddeling" border="0"></a>
@@ -479,7 +479,7 @@ propiedad llamada</i> `height`, <i>la cual le especificamos cuanto porcentaje de
 
 // ⭐ El <b>VH</b> significa `VIEWPORT` y hace referencia la área visible de dicho objeto. En este caso 100% se vera la totalidad del espacio visible.<br>
 
-<h2>CLASE 07: FLEXBOX</h2>
+<h2 align="center">CLASE 7: FLEX BOX</h2>
 Flexbox, es una tecnología que nos permite ajustar los elementos de la pantalla. Se basa en el principio
 fundamental de "Un padre ordenando a sus hijos". Siempre se le aplica al <b>`PADRE`</b>, nunca a los hijos. Es una tecnología UNIDIMENSIONAL:<br>
 
