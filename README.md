@@ -582,6 +582,9 @@ Las transiciones en CSS hacen que el cambio entre dos estados de un elemento sea
 // ⭐ En este caso el tamaño del boton cambiara suavemente y no de golpe al pasar el cursos sobre el.
 
 
+<h2 align="center">CLASE 8: Responsive Design y Unidades Relativas</h2>
+
+
 
 
 
