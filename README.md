@@ -293,8 +293,9 @@ También añadimos un campo para el ingreso de texto largo, llamado <b>AREA DE T
 
 A la hora de empezar a crear una página web, debemos de tener en cuenta como esta desarrollada su `LYOUT`, es decir, como esta estructurada. En versiones anteriores de HTML, se utilizaban `< DIV >` para crear cada parte de la web y se le asignaba un nombre con el atributo `ID` para identificar dichas partes, pero con la llegada de `HTML 5`, se incorporaron `ETIQUETAS SEMANTICAS` que permiten identificar a los navegadores, de que sección se trata.<br>
 <br>
-  
-![Mascota](https://i.ibb.co/rRqPcMG2/LYOUT-HTML5.webp "Título opcional")
+
+<a href="https://ibb.co/pmBYfGQ"><img src="https://i.ibb.co/ZZpqBtS/LYOUT-HTML5.webp" alt="LYOUT-HTML5" border="0"></a>  
+
   
 <i>El uso de éstas etiquetas, forma parte de las <b>BUENAS PRÁCTICAS de HTML</b>. Algunas etiquetas de estructura son:<br>
 `< header >` ➡️ <i>Es la parte superior de la página o de una sección. Suele llevar el logotipo, el título principal o una barra de búsqueda.</i><br>
