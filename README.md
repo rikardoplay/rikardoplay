@@ -583,6 +583,19 @@ Las transiciones en CSS hacen que el cambio entre dos estados de un elemento sea
 
 
 <h2 align="center">CLASE 8: Responsive Design y Unidades Relativas</h2>
+FALTA RESUMEN
+
+<h2 align="center">CLASE 9: POSICIONES</h2>
+Sirven para hacer ajustes de posición de los elementos. Estos ajustes son especiales y por lo general, no se pueden hacer con flexbox. A continuación veremos 5 tipos de posiciones:<br>
+
+`POSITION STATIC`<br>
+`POSITION RELATIVE`<br>
+`POSITION ABSOLUTE`<br>
+`POSITION FIXED`<br>
+`POSITION STICKY`<br>
+
+
+
 
 
 
